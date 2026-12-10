@@ -4,8 +4,9 @@
 
 To develop a Django-based web application that performs CRUD (Create, Read, Update, and Delete) operations on student records.
 ## FORUMULA
- P = I2R
- P --> Power (in watts)
+ P = I2R  
+ 
+ P --> Power (in watts)                                                          
  I --> Intensity
  R --> Resistance
 
@@ -128,13 +129,15 @@ urlpatterns = [
 
 ## SERVERSIDE PROCESSING
 
-![Uploading 726610831-c1a091d6-8d40-4f65-8aec-33905381d025.png…]()
+<img width="685" height="217" alt="Screenshot 2026-12-10 190408" src="https://github.com/user-attachments/assets/1ce54d1d-f0b7-4a49-af55-e5f3e8f50d12" />
+
 
 
 
 
 ## HOMEPAGE
-[Uploading 726610831-c1a091d6-8d40-4f65-8aec-33905381d025.png…]()
+<img width="682" height="341" alt="Screenshot 2026-12-10 190416" src="https://github.com/user-attachments/assets/05ad79a6-dafe-4bfb-b75c-6955780158f0" />
+
 
 
 ## RESULT
